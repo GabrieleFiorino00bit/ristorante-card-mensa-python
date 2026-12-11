@@ -1,0 +1,40 @@
+Nome:giuseppe fastrano
+Credito:10.00
+Id:2075202
+
+Nome:giovanna mensalto
+Credito:150.39
+Id:6371897
+
+Nome:alessandro ada
+Credito:20.99
+Id:0417018
+
+Nome:beatrice bianchi
+Credito:30.99
+Id:4576911
+
+Nome:carlo cattaneo
+Credito:55.99
+Id:0471268
+
+Nome:davide di marco
+Credito:70.0
+Id:6936972
+
+Nome:emanuela esposito
+Credito:86.0
+Id:2198345
+
+Nome:federico ferrari
+Credito:0.0
+Id:8321543
+
+Nome:giulia giordano
+Credito:0.0
+Id:4324578
+
+Nome:oscar olivieri
+Credito:109.00
+Id:2476951
+
